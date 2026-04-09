@@ -1,0 +1,390 @@
+<!--
+  ~ SPDX-FileCopyrightText: 2026 Simone Esposito
+  ~ SPDX-License-Identifier: Apache-2.0
+  -->
+<resources>
+
+    <string name="app_name">OpenAssistant</string>
+
+    <!-- Setup wizard -->
+    <string name="setup_welcome_title">Welcome to OpenAssistant</string>
+    <string name="setup_welcome_subtitle">A fully private, offline voice assistant.\nNo cloud. No tracking. Just you.</string>
+    <string name="setup_get_started">Get Started</string>
+    <string name="setup_permissions_title">App Permissions</string>
+    <string name="setup_permissions_subtitle">OpenAssistant needs these permissions to work properly.\n\nAll processing happens on your device — nothing leaves your phone.</string>
+    <string name="setup_grant_permissions">Grant Permissions</string>
+    <string name="setup_skip_permissions">Skip for now</string>
+    <string name="setup_perm_microphone">Microphone</string>
+    <string name="setup_perm_camera">Camera</string>
+    <string name="setup_perm_contacts">Contacts</string>
+    <string name="setup_perm_notifications">Notifications</string>
+    <string name="setup_perm_notification_listener">Read Notifications</string>
+    <string name="setup_grant_notification_access">Grant Notification Access</string>
+    <string name="setup_models_title">Download AI Models</string>
+    <string name="setup_models_subtitle">These models run entirely on your device. Wi-Fi is recommended.</string>
+    <string name="setup_download_all">Download Required Models</string>
+    <string name="setup_models_required">Required (~%1$d MB)</string>
+    <string name="setup_models_optional">Optional (download later in Settings)</string>
+    <string name="setup_downloading">Downloading…</string>
+    <string name="setup_assistant_title">Set as Default Assistant</string>
+    <string name="setup_assistant_subtitle">Make OpenAssistant your default digital assistant to activate it with:\n\n• Long-press the power button\n• Swipe up from screen corners\n• Long-press the Home button\n\nYou can change this anytime in Settings.</string>
+    <string name="setup_set_default">Set as Default Assistant</string>
+    <string name="setup_skip_default">Skip — I\'ll use it as an app only</string>
+    <string name="setup_ready_title">You\'re All Set!</string>
+    <string name="setup_ready_subtitle">OpenAssistant is ready. Try saying or typing a command.</string>
+    <string name="setup_open_app">Open Assistant</string>
+    <string name="setup_continue">Continue →</string>
+    <string name="setup_permission_granted">✓ Permission Granted — Continue</string>
+
+    <!-- Chat screen -->
+    <string name="chat_title">OpenAssistant</string>
+    <string name="chat_hint">Type a message…</string>
+    <string name="chat_empty_title">How can I help you?</string>
+    <string name="chat_empty_subtitle">Tap the mic or type a command</string>
+    <string name="chat_empty_examples">\"Turn on flashlight\" · \"Set a timer for 5 min\"\n\"Show Central Park on map\" · \"Open WiFi\"</string>
+    <string name="chat_input_listening_hint">Listening…</string>
+    <string name="chat_copy">Copy</string>
+    <string name="chat_attach_image_title">Attach Image</string>
+    <string name="chat_take_photo">Take Photo</string>
+    <string name="chat_choose_gallery">Choose from Gallery</string>
+    <string name="chat_cancel">Cancel</string>
+    <string name="chat_vision_model_required">Download the Vision model in Settings first</string>
+    <string name="chat_vision_default_prompt">Describe this image in detail.</string>
+    <string name="drawer_new_chat">New Chat</string>
+    <string name="drawer_recent">Recent Conversations</string>
+    <string name="drawer_empty">No conversations yet</string>
+    <string name="date_today">Today</string>
+    <string name="date_yesterday">Yesterday</string>
+    <plurals name="date_days_ago">
+        <item quantity="one">%1$d day ago</item>
+        <item quantity="other">%1$d days ago</item>
+    </plurals>
+
+    <!-- Settings screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_models">AI Models</string>
+    <string name="settings_section_system">System Integration</string>
+    <string name="settings_section_features">Features</string>
+    <string name="settings_section_about">About</string>
+    <string name="settings_default_assistant">Default Assistant</string>
+    <string name="settings_default_assistant_set">OpenAssistant is your default</string>
+    <string name="settings_default_assistant_not_set">Not set as default</string>
+    <string name="settings_notification_access">Notification Access</string>
+    <string name="settings_notification_access_enabled">Enabled — can read notifications</string>
+    <string name="settings_notification_access_disabled">Tap to grant access</string>
+    <string name="settings_routines">Routines</string>
+    <string name="settings_routines_subtitle">Automate actions with trigger phrases</string>
+    <string name="settings_mcp_servers">MCP Servers</string>
+    <string name="settings_mcp_servers_subtitle">Connect external tools &amp; services</string>
+    <string name="settings_skills">Skills</string>
+    <string name="settings_skills_subtitle">AI behavior presets for specialized help</string>
+    <string name="settings_experimental">Experimental</string>
+    <string name="settings_experimental_subtitle">AI acceleration &amp; beta features</string>
+    <string name="settings_privacy">Privacy</string>
+    <string name="settings_privacy_subtitle">All processing is 100% on-device</string>
+    <string name="settings_about">About OpenAssistant</string>
+    <string name="settings_about_version">Version %1$s</string>
+    <string name="settings_cd_downloaded">Downloaded</string>
+    <string name="settings_cd_download">Download</string>
+
+    <!-- Experimental screen -->
+    <string name="experimental_title">Experimental Features</string>
+    <string name="experimental_warning">These features are experimental and may affect stability.</string>
+    <string name="experimental_ai_backend">AI Processing Mode</string>
+    <string name="experimental_backend_cpu">CPU</string>
+    <string name="experimental_backend_cpu_desc">Compatible with all devices (default)</string>
+    <string name="experimental_backend_gpu">GPU</string>
+    <string name="experimental_backend_gpu_desc">Faster on most modern devices</string>
+    <string name="experimental_backend_npu">NPU</string>
+    <string name="experimental_backend_npu_desc">Fastest on high-end devices</string>
+    <string name="experimental_backend_npu_unsupported">(may not be supported on this device)</string>
+    <string name="experimental_backend_changed">AI backend changed. Restart the app for changes to take effect.</string>
+
+    <!-- Privacy screen -->
+    <string name="privacy_title">Privacy</string>
+    <string name="privacy_tagline">Your privacy is guaranteed by design.</string>
+    <string name="privacy_fact_ondevice_title">On-Device Processing</string>
+    <string name="privacy_fact_ondevice_desc">All AI models run 100% on your device. Your conversations never leave your phone.</string>
+    <string name="privacy_fact_telemetry_title">No Telemetry</string>
+    <string name="privacy_fact_telemetry_desc">OpenAssistant collects zero analytics, crash reports, or usage data.</string>
+    <string name="privacy_fact_cloud_title">No Cloud Services</string>
+    <string name="privacy_fact_cloud_desc">No account required. No sign-in. No data synced to any server.</string>
+    <string name="privacy_fact_search_title">Web Searches</string>
+    <string name="privacy_fact_search_desc">When you explicitly ask to search the web, a query is sent to DuckDuckGo. This is the only network request besides model downloads.</string>
+    <string name="privacy_fact_opensource_title">Open Source</string>
+    <string name="privacy_fact_opensource_desc">The entire source code is publicly auditable. You can verify every claim.</string>
+    <string name="privacy_data_management">Data Management</string>
+    <string name="privacy_delete_conversations">Delete Conversations</string>
+    <string name="privacy_delete_images">Delete Saved Images</string>
+    <string name="privacy_delete_all">Delete All Data &amp; Reset</string>
+    <string name="privacy_delete_conversations_dialog_title">Delete Conversations?</string>
+    <string name="privacy_delete_conversations_dialog_body">This will permanently delete all chat history. This cannot be undone.</string>
+    <string name="privacy_delete_conversations_dialog_confirm">Delete</string>
+    <string name="privacy_conversations_deleted_toast">Conversations deleted</string>
+    <string name="privacy_delete_images_dialog_title">Delete Saved Images?</string>
+    <string name="privacy_delete_images_dialog_body">This will permanently delete all images saved by the assistant. This cannot be undone.</string>
+    <string name="privacy_delete_images_dialog_confirm">Delete</string>
+    <string name="privacy_images_deleted_toast">Images deleted</string>
+    <string name="privacy_reset_dialog_title">Delete All Data &amp; Reset?</string>
+    <string name="privacy_reset_dialog_body">This will delete all downloaded models, clear all preferences, and restart the app from the setup wizard. This cannot be undone.</string>
+    <string name="privacy_reset_dialog_confirm">Delete &amp; Reset</string>
+    <string name="privacy_reset_dialog_cancel">Cancel</string>
+
+    <!-- Routines screen -->
+    <string name="routines_title">Routines</string>
+    <string name="routines_empty">No routines yet.\nTap + to create one.</string>
+    <string name="routines_card_trigger_label">Trigger: \"%1$s\"</string>
+    <plurals name="routines_card_steps">
+        <item quantity="one">%1$d step</item>
+        <item quantity="other">%1$d steps</item>
+    </plurals>
+    <string name="routines_dialog_title">New Routine</string>
+    <string name="routines_field_name">Routine name</string>
+    <string name="routines_field_trigger">Trigger phrase</string>
+    <string name="routines_field_trigger_placeholder">e.g. good morning</string>
+    <string name="routines_field_steps">Steps</string>
+    <string name="routines_dialog_add">Add</string>
+    <string name="routines_dialog_cancel">Cancel</string>
+    <string name="routines_preset_weather_notif_greeting">Weather + Notifications + Greeting</string>
+    <string name="routines_preset_play_music">Play Music</string>
+    <string name="routines_preset_flashlight_greeting">Flashlight On + Greeting</string>
+    <string name="routines_preset_read_notif">Read Notifications</string>
+    <string name="routines_preset_weather_report">Weather Report</string>
+    <string name="routine_flashlight_greeting">Flashlight is on!</string>
+    <string name="routine_good_morning_name">Good Morning</string>
+    <string name="routine_good_morning_trigger">good morning</string>
+    <string name="routine_good_morning_greeting">Have a great day!</string>
+
+    <!-- MCP settings screen -->
+    <string name="mcp_title">MCP Servers</string>
+    <string name="mcp_empty">No MCP servers configured. Tap + to add one.\n\nExamples:\n• Home Assistant: http://homeassistant.local:8123/mcp\n• Any MCP-compatible server</string>
+    <string name="mcp_description">Connect to external tools via the Model Context Protocol. MCP lets you control smart home devices, access calendars, and more.</string>
+    <plurals name="mcp_tools_discovered">
+        <item quantity="one">%1$d tool discovered</item>
+        <item quantity="other">%1$d tools discovered</item>
+    </plurals>
+    <string name="mcp_status_connecting">Connecting…</string>
+    <string name="mcp_status_error">Connection failed</string>
+    <string name="mcp_status_disconnected">Disconnected</string>
+    <string name="mcp_dialog_title">Add MCP Server</string>
+    <string name="mcp_field_name">Server name</string>
+    <string name="mcp_field_name_placeholder">e.g. Notion, Home Assistant</string>
+    <string name="mcp_field_url">Server URL</string>
+    <string name="mcp_field_url_placeholder">https://mcp.notion.com/mcp</string>
+    <string name="mcp_field_token">API Token (optional)</string>
+    <string name="mcp_field_token_placeholder">Bearer token for authenticated servers</string>
+    <string name="mcp_dialog_add">Add</string>
+    <string name="mcp_dialog_cancel">Cancel</string>
+    <string name="mcp_invalid_url">Invalid URL. Please enter a valid HTTPS address.</string>
+
+    <!-- Skills screen -->
+    <string name="skills_title">Skills</string>
+    <string name="skills_empty">No skills available.</string>
+    <string name="skills_description">Skills customize how the AI responds. Activate a skill to get specialized help.</string>
+    <string name="skills_badge_active">Active</string>
+    <string name="skills_deactivate">Deactivate</string>
+    <string name="skills_field_icon">Icon</string>
+    <string name="skills_field_name">Name</string>
+    <string name="skills_field_description">Description</string>
+    <string name="skills_field_system_prompt">System prompt</string>
+    <string name="skills_field_system_prompt_placeholder">Describe how the AI should behave…</string>
+    <string name="skills_field_triggers">Trigger phrases (comma-separated)</string>
+    <string name="skills_field_triggers_placeholder">e.g. cooking, recipe, meal</string>
+    <string name="skills_dialog_add">Add</string>
+    <string name="skills_dialog_cancel">Cancel</string>
+    <string name="skills_reset_defaults">Reset to Defaults</string>
+    <string name="skills_auto_activate">Auto-activate by keywords</string>
+    <string name="skills_auto_activate_desc">Automatically switch skills when trigger words are detected</string>
+    <string name="skills_new_skill">New Skill</string>
+    <string name="skills_edit_skill">Edit Skill</string>
+    <string name="skills_save">Save</string>
+
+    <!-- Assistant overlay -->
+    <string name="overlay_processing">Processing…</string>
+    <string name="overlay_ask_placeholder">Ask OpenAssistant</string>
+    <string name="overlay_setup_needed">Setup Required</string>
+    <string name="overlay_setup_message">Please open OpenAssistant to complete setup and download AI models.</string>
+    <string name="overlay_open_app">Open App</string>
+
+    <!-- Engine responses -->
+    <string name="engine_no_model_response">I need the AI model to answer that. Download it from Settings, or try a specific command like: flashlight on, set alarm, weather, play music.</string>
+    <string name="engine_ai_trouble">I\'m having trouble right now. Try a specific command.</string>
+    <string name="engine_generic_error">Something went wrong. Please try again.</string>
+    <string name="engine_weather_offline">I can\'t check the weather because you\'re offline.</string>
+    <string name="engine_weather_not_found">I couldn\'t find weather for \"%1$s\".</string>
+    <string name="engine_weather_result">It\'s currently %1$s°C in %2$s with %3$s. Wind speed is %4$s km/h.</string>
+    <string name="engine_time_response">It\'s %1$s</string>
+    <string name="engine_date_response">Today is %1$s</string>
+    <string name="engine_app_not_found_title">App not found</string>
+    <string name="engine_app_not_found_body">Couldn\'t find: %1$s</string>
+    <string name="engine_alarm_label_morning">Morning alarm</string>
+    <string name="engine_alarm_label_noon">Noon alarm</string>
+    <string name="engine_alarm_label_evening">Evening alarm</string>
+    <string name="engine_alarm_label_default">Alarm</string>
+    <string name="engine_routine_unknown_step">Unknown step: %1$s</string>
+
+    <!-- Weather conditions (WMO codes from Open-Meteo) -->
+    <string name="weather_clear_sky">Clear sky</string>
+    <string name="weather_mainly_clear">Mainly clear</string>
+    <string name="weather_partly_cloudy">Partly cloudy</string>
+    <string name="weather_overcast">Overcast</string>
+    <string name="weather_foggy">Foggy</string>
+    <string name="weather_drizzle">Drizzle</string>
+    <string name="weather_freezing_drizzle">Freezing drizzle</string>
+    <string name="weather_rain">Rain</string>
+    <string name="weather_freezing_rain">Freezing rain</string>
+    <string name="weather_snowfall">Snowfall</string>
+    <string name="weather_snow_grains">Snow grains</string>
+    <string name="weather_rain_showers">Rain showers</string>
+    <string name="weather_snow_showers">Snow showers</string>
+    <string name="weather_thunderstorm">Thunderstorm</string>
+    <string name="weather_thunderstorm_hail">Thunderstorm with hail</string>
+    <string name="weather_unknown">Unknown</string>
+
+    <!-- Action executor responses -->
+    <string name="action_map_opening">Opening map for %1$s</string>
+    <string name="action_calendar_creating">Creating calendar event: %1$s</string>
+    <string name="action_contact_creating">Creating contact: %1$s</string>
+    <string name="action_email_opening">Opening email to %1$s</string>
+    <string name="action_sms_opening">Opening SMS to %1$s</string>
+    <string name="action_flashlight_on">Flashlight turned on</string>
+    <string name="action_flashlight_off">Flashlight turned off</string>
+    <string name="action_flashlight_unavailable">No flashlight available on this device</string>
+    <string name="action_flashlight_error">Couldn\'t control flashlight: %1$s</string>
+    <string name="action_settings_opening">Opening %1$s</string>
+    <string name="action_settings_wifi_name">Wi-Fi settings</string>
+    <string name="action_settings_bluetooth_name">Bluetooth settings</string>
+    <string name="action_alarm_setting">Setting alarm for %1$s:%2$s</string>
+    <string name="action_timer_setting_prefix">Setting timer for </string>
+    <string name="action_timer_minutes">%1$dm </string>
+    <string name="action_timer_seconds">%1$ds</string>
+    <string name="action_reminder_set">Reminder set %1$s: %2$s</string>
+    <plurals name="action_reminder_in_minutes">
+        <item quantity="one">in %1$d minute</item>
+        <item quantity="other">in %1$d minutes</item>
+    </plurals>
+    <string name="action_reminder_at_time">at %1$d:%2$s</string>
+    <string name="action_reminder_in_30">in 30 minutes</string>
+    <string name="action_reminder_no_service">Couldn\'t set reminder — alarm service unavailable</string>
+    <string name="action_reminder_no_permission">Cannot set reminder: exact alarm permission not granted. Please allow it in Settings.</string>
+    <string name="action_brightness_set">Brightness set to %1$d%%</string>
+    <string name="action_brightness_error">Couldn\'t change brightness. Grant system settings permission in Android settings.</string>
+    <string name="action_dnd_on">Do Not Disturb turned on</string>
+    <string name="action_dnd_off">Do Not Disturb turned off</string>
+    <string name="action_dnd_grant_access">Please grant Do Not Disturb access to OpenAssistant</string>
+    <string name="action_dnd_no_service">Couldn\'t access notification service</string>
+    <string name="action_dnd_error">Couldn\'t change Do Not Disturb: %1$s</string>
+    <string name="action_app_opening">Opening app</string>
+    <string name="action_app_not_found">App not found: %1$s</string>
+    <string name="action_search_web">Searching for: %1$s</string>
+    <string name="action_music_playing">Playing: %1$s</string>
+    <string name="action_music_searching">Searching for: %1$s</string>
+    <string name="action_media_playing">Playing media</string>
+    <string name="action_media_paused">Media paused</string>
+    <string name="action_media_next">Skipping to next track</string>
+    <string name="action_media_previous">Going to previous track</string>
+    <string name="action_media_unknown">Unknown media action: %1$s</string>
+    <string name="action_volume_up">Volume up</string>
+    <string name="action_volume_down">Volume down</string>
+    <string name="action_volume_muted">Muted</string>
+    <string name="action_volume_unmuted">Unmuted</string>
+    <string name="action_volume_set">Volume set to %1$d%%</string>
+    <string name="action_volume_unknown">Unknown volume action</string>
+    <string name="action_weather_checking">Checking weather for %1$s</string>
+    <string name="action_notifications_none">You have no notifications.</string>
+    <plurals name="action_notifications_count">
+        <item quantity="one">You have %1$d notification:\n%2$s</item>
+        <item quantity="other">You have %1$d notifications:\n%2$s</item>
+    </plurals>
+    <string name="action_routine_running">Running routine: %1$s</string>
+    <string name="action_invalid_coordinates">Invalid coordinates</string>
+    <string name="action_invalid_phone_or_contact">Invalid phone number or contact name</string>
+
+    <!-- Action labels shown below assistant message bubbles -->
+    <string name="label_show_map">📍 Map opened</string>
+    <string name="label_create_calendar_event">📅 Calendar event</string>
+    <string name="label_create_contact">👤 Contact created</string>
+    <string name="label_send_email">✉️ Email</string>
+    <string name="label_make_call">📞 Call</string>
+    <string name="label_send_sms">💬 SMS</string>
+    <string name="label_set_flashlight">🔦 Flashlight</string>
+    <string name="label_open_wifi_settings">📶 WiFi settings</string>
+    <string name="label_open_bluetooth_settings">📡 Bluetooth settings</string>
+    <string name="label_set_alarm">⏰ Alarm set</string>
+    <string name="label_set_timer">⏱️ Timer set</string>
+    <string name="label_open_app">📱 App opened</string>
+    <string name="label_web_search">🔍 Web search</string>
+    <string name="label_play_music">🎵 Playing</string>
+    <string name="label_media_control">🎵 Media</string>
+    <string name="label_set_volume">🔊 Volume</string>
+    <string name="label_set_brightness">🔆 Brightness</string>
+    <string name="label_set_do_not_disturb">🔕 Do Not Disturb</string>
+    <string name="label_set_reminder">⏰ Reminder set</string>
+    <string name="label_calculate">🧮 Calculator</string>
+    <string name="label_weather">🌤️ Weather</string>
+    <string name="label_convert">📐 Conversion</string>
+    <string name="label_read_notifications">🔔 Notifications</string>
+    <string name="label_run_routine">⚡ Routine</string>
+    <string name="label_show_result">ℹ️ Info</string>
+
+    <!-- Live session -->
+    <string name="live_listening">Listening\u2026</string>
+    <string name="live_processing">Processing\u2026</string>
+    <string name="live_speaking">Speaking\u2026</string>
+
+    <!-- Notifications -->
+    <string name="notification_reminder_title">Reminder</string>
+    <string name="notification_download_title">Downloading %1$s</string>
+    <string name="notification_download_body">OpenAssistant is preparing your AI models\u2026</string>
+    <string name="notification_channel_downloads_desc">Shows progress when downloading AI models</string>
+    <string name="notification_channel_assistant_desc">Assistant notifications and responses</string>
+
+    <!-- Speech / models -->
+    <string name="error_action_failed">Sorry, I couldn\'t complete that action. Please try again.</string>
+    <string name="speech_model_not_available">Speech model not available. Download it from Settings.</string>
+    <string name="speech_model_load_failed">Failed to load speech model: %1$s</string>
+    <string name="speech_model_not_loaded">Speech model not loaded</string>
+    <string name="speech_mic_permission_required">Microphone permission is required for voice input</string>
+    <string name="speech_mic_failed">Failed to start microphone: %1$s</string>
+    <string name="speech_recognition_error">Recognition error</string>
+    <string name="model_download_failed">Download failed</string>
+    <string name="model_desc_vosk">Offline voice recognition — English (enhanced)</string>
+    <string name="model_desc_gemma3_1b">AI brain for conversations &amp; answers</string>
+    <string name="model_desc_fastvlm_05b">Image understanding &amp; visual questions</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_back">Back</string>
+    <string name="cd_send">Send</string>
+    <string name="cd_mic_start">Start listening</string>
+    <string name="cd_mic_stop">Stop listening</string>
+    <string name="cd_stop_speaking">Stop speaking</string>
+    <string name="cd_add_routine">Add routine</string>
+    <string name="cd_delete_routine">Delete routine</string>
+    <string name="cd_add_mcp_server">Add MCP server</string>
+    <string name="cd_remove_mcp_server">Remove server</string>
+    <string name="cd_create_skill">Create skill</string>
+    <string name="cd_delete_skill">Delete skill</string>
+    <string name="cd_edit_skill">Edit skill</string>
+    <string name="cd_builtin_skill">Built-in skill</string>
+    <string name="cd_menu">Menu</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_full_image">Full image</string>
+    <string name="cd_attached_image">Attached image</string>
+    <string name="cd_remove">Remove</string>
+    <string name="cd_attach">Attach</string>
+    <string name="cd_live_mode">Live mode</string>
+    <string name="cd_delete_conversation">Delete conversation</string>
+    <string name="cd_error">Error</string>
+    <string name="cd_end_live">End live session</string>
+    <string name="cd_stop_ai_listen">Stop AI and listen</string>
+    <string name="cd_end_session">End session</string>
+    <string name="cd_camera_off">Turn camera off</string>
+    <string name="cd_camera_on">Turn camera on</string>
+    <string name="cd_unmute">Unmute</string>
+    <string name="cd_mute">Mute</string>
+    <string name="cd_resume">Resume</string>
+    <string name="cd_pause">Pause</string>
+    <string name="cd_retry_connection">Retry connection</string>
+    <string name="cd_disconnect">Disconnect</string>
+
+</resources>
